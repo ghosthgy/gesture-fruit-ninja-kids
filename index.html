@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>多巴胺水果乐园 - 互动体感切水果</title>
+  
+  <!-- 引入适合 4 岁儿童的圆润卡通字体 Fredoka -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- 引入 MediaPipe Hands CDN 依赖 -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <!-- Hidden Webcam Video (Mirrored & opacity-blended for AR feel) -->
+  <video id="webcam" class="absolute inset-0 w-full h-full video-mirrored opacity-25 z-0 pointer-events-none hidden" autoplay playsinline></video>
+
+  <!-- 游戏画布容器 -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- 顶部的模式显示标签 (体感/鼠标自动切换) -->
+  <div id="mode-badge" class="mode-badge">
+    <span id="mode-icon">🖱️</span>
+    <span id="mode-text">加载中...</span>
+  </div>
+
+  <!-- 儿童友好型多巴胺 UI 覆盖层 -->
+  <div id="ui-overlay" class="ui-overlay">
+    <div class="start-container">
+      <h1 class="game-title">水果乐园 🍎🍒</h1>
+      <p class="game-subtitle">动一动，切水果！</p>
+      
+      <!-- 提示家长和儿童授权体感 -->
+      <div id="camera-tip" class="camera-tip">
+        提示：允许使用摄像头，可开启双手体感互动模式哦！📷
+      </div>
+
+      <!-- 巨大的 Q 弹开始按钮 -->
+      <button id="start-btn" class="start-btn">
+        <span class="btn-text">开始游戏</span>
+        <span class="btn-icon">🎮</span>
+      </button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
