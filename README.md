@@ -1,15 +1,24 @@
 # 🍭 多巴胺水果乐园 - 网页端体感互动切水果游戏 (儿童版)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Play%20Now-brightgreen?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ghosthgy.github.io/gesture-fruit-ninja-kids/)
+
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/your-username/fruit-nanja?style=flat-square&logo=github&label=Stars&color=gold)](https://github.com/your-username/fruit-nanja/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/your-username/fruit-nanja?style=flat-square&logo=github&label=Forks&color=orange)](https://github.com/your-username/fruit-nanja/network/members)
-[![Web Demo](https://img.shields.io/badge/Web%20Demo-Online-brightgreen?style=flat-square&logo=google-chrome&logoColor=white)](https://your-username.github.io/fruit-nanja/)
+[![GitHub Stars](https://img.shields.io/github/stars/ghosthgy/gesture-fruit-ninja-kids?style=flat-square&logo=github&label=Stars&color=gold)](https://github.com/ghosthgy/gesture-fruit-ninja-kids/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ghosthgy/gesture-fruit-ninja-kids?style=flat-square&logo=github&label=Forks&color=orange)](https://github.com/ghosthgy/gesture-fruit-ninja-kids/network/members)
 [![Vite](https://img.shields.io/badge/Vite-5.x-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-Hands-00C4B6?style=flat-square&logo=google&logoColor=white)](https://github.com/google-ai-edge/mediapipe)
 [![Web Audio API](https://img.shields.io/badge/Web_Audio-API-FF8B94?style=flat-square)](https://developer.mozilla.org/zh-CN/docs/Web/API/Web_Audio_API)
 [![Pure Vanilla JS](https://img.shields.io/badge/JS-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/)
 
 一款专为 **4岁低幼龄儿童** 量身打造的网页端**体感互动切水果游戏**。本项目无需任何专业体感外设，只需普通的电脑/平板摄像头即可畅玩。整体设计融合了前沿的 AI 视觉追踪技术与儿童心理学，为孩子们带来健康、欢快且零挫败感的奇幻水果盛宴！
+
+---
+
+## 🚀 快速体验 (Quick Start & Demo)
+
+> ### **👉 🚀 [【点击这里立即在线试玩体感游戏】](https://ghosthgy.github.io/gesture-fruit-ninja-kids/)**
+> 
+> 💡 **温馨提示**：请确保设备带有摄像头，并在浏览器弹出提示时授予摄像头访问权限。如果您的设备没有摄像头，游戏会自动降级为鼠标/触摸控制模式，家长与宝贝同样可以畅玩！
 
 ---
 
@@ -39,7 +48,7 @@
 
 ### 1. 视觉与体验 (Child-friendly Visuals)
 *   **多巴胺马卡龙配色**：精选了樱花粉、柠檬黄、薄荷绿等高饱和度、低刺激性的色彩，保护儿童视力并激发快乐情绪。
-*   **卡通拟人化水果**：绘制的西瓜、香蕉和苹果不仅具有圆润的边缘和精致的果肉细节，还自带蠢萌的“眨眼”和“微笑”表情。
+*   **卡通拟人化水果**：绘制的西瓜、香蕉和苹果不仅具有圆润的边缘和精致 of 果肉细节，还自带蠢萌的“眨眼”和“微笑”表情。
 *   **零挫败感机制**：**绝对无炸弹！** 水果掉落屏幕外不会扣分，反而会在底部溅起一个彩色的可爱气泡水花，给予积极反馈。
 
 ### 2. 镜面体感交互 (Camera Motion Integration)
@@ -61,9 +70,10 @@
 ## 📁 目录结构 (Directory Structure)
 
 ```text
-fruit-nanja/
+gesture-fruit-ninja-kids/
 ├── index.html            # 网页入口文件 (引入 Google 字体与 MediaPipe CDN 脚本)
 ├── package.json          # Vite 配置及依赖声明
+├── vite.config.js        # Vite 路径配置文件 (相对基础路径适配 GitHub Pages)
 ├── src/
 │   ├── main.js           # 游戏总控制器 (Canvas 逻辑、MediaPipe 手势跟踪与碰撞算法)
 │   ├── audioManager.js   # 纯 Web Audio 声音合成模块 (BGM 及音效合成算法)
@@ -78,7 +88,8 @@ fruit-nanja/
 
 ### 1. 克隆或解压项目到您的本地工作目录：
 ```bash
-cd fruit-nanja
+git clone https://github.com/ghosthgy/gesture-fruit-ninja-kids.git
+cd gesture-fruit-ninja-kids
 ```
 
 ### 2. 安装 Vite 构建工具及依赖：
